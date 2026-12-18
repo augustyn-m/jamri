@@ -4,7 +4,7 @@ import (
 	"fmt"
 	"os"
 
-	"github.com/pr0sp3ro/jamri/internal/cli"
+	"github.com/augustyn-m/jamri/internal/cli"
 )
 
 func main() {

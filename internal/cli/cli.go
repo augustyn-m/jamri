@@ -7,7 +7,7 @@ import (
 	"time"
 	"unicode"
 
-	"github.com/pr0sp3ro/jamri/internal/store"
+	"github.com/augustyn-m/jamri/internal/store"
 )
 
 const usage = `Usage:

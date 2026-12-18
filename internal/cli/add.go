@@ -6,7 +6,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/pr0sp3ro/jamri/internal/store"
+	"github.com/augustyn-m/jamri/internal/store"
 )
 
 func addArguments(args []string, now time.Time) (store.CompletedTask, error) {

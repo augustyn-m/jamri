@@ -8,7 +8,7 @@ import (
 	"strings"
 	"unicode"
 
-	"github.com/pr0sp3ro/jamri/internal/store"
+	"github.com/augustyn-m/jamri/internal/store"
 )
 
 func pause(db *store.Store, args []string) error {

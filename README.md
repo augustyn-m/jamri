@@ -9,7 +9,7 @@ A time tracker for the command line. Start a task, pause for lunch, stop when yo
 Requires Go 1.27+ and a C compiler, because the SQLite driver uses CGO.
 
 ```sh
-CGO_ENABLED=1 go install github.com/pr0sp3ro/jamri/cmd/jamri@latest
+CGO_ENABLED=1 go install github.com/augustyn-m/jamri/cmd/jamri@latest
 ```
 
 The binary goes to `$(go env GOPATH)/bin`. From a clone, `./scripts/install.sh` builds it into `~/.local/bin` instead, which is also where the optional shutdown service expects it.

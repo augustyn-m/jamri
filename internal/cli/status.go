@@ -4,8 +4,8 @@ import (
 	"fmt"
 	"os"
 
-	"github.com/pr0sp3ro/jamri/internal/notify"
-	"github.com/pr0sp3ro/jamri/internal/store"
+	"github.com/augustyn-m/jamri/internal/notify"
+	"github.com/augustyn-m/jamri/internal/store"
 )
 
 func printStatus(db *store.Store) error {

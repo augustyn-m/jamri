@@ -11,7 +11,7 @@ import (
 	"text/tabwriter"
 	"time"
 
-	"github.com/pr0sp3ro/jamri/internal/store"
+	"github.com/augustyn-m/jamri/internal/store"
 )
 
 func historyRange(args []string, now time.Time) (time.Time, time.Time, error) {

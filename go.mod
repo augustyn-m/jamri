@@ -1,4 +1,4 @@
-module github.com/pr0sp3ro/jamri
+module github.com/augustyn-m/jamri
 
 go 1.27.2
 
